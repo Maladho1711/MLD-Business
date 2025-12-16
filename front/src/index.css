@@ -10,8 +10,8 @@
   color-scheme: dark;
   --text: #f9fafb;       /* texte clair */
   --bg: #111827;         /* gris très foncé pour le fond */
-  --primary: #0ea5e9;    /* accent cyan */
-  --secondary: #f59e0b;  /* accent jaune foncé */
+  --primary: #3b82f6;    /* accent bleu */
+  --secondary: #f97316;  /* accent orange */
   --card-bg: #1f2937;    /* cartes / sections */
   --hover-bg: #374151;   /* hover sur cartes / boutons */
   --border: #374151;     /* bordures sombres */
@@ -39,6 +39,25 @@ body, html, #root {
   font-family: inherit;
 }
 
+/* ==================== SCROLLBAR PERSONNALISÉE ==================== */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(31, 41, 55, 0.5);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(107, 114, 128, 0.5);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 114, 128, 0.8);
+}
+
 /* ==================== LINKS ==================== */
 a {
   font-weight: 500;
@@ -47,7 +66,7 @@ a {
   transition: color 0.3s;
 }
 a:hover {
-  color: #38bdf8; /* accent plus clair */
+  color: #60a5fa; /* accent plus clair */
 }
 
 /* ==================== HEADINGS ==================== */
